@@ -1,6 +1,6 @@
 ## Chapter 1: Foundation Cube ✅
 
-**File**: `res://commons/primitives/cubes/cube_scene.tscn` (Already exists)
+**File**: `res://commons/primitives/cubes/cube_scene.tscn` 
 
 ### What You Learn
 - Basic 3D scene structure
