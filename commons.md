@@ -1,0 +1,1 @@
+The /commons folder serves as a shared library of reusable components and assets 
